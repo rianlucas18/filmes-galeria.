@@ -1,0 +1,82 @@
+<!--
+# 🎬 Galeria de Filmes Favoritos
+
+Este projeto contém uma página HTML com uma galeria de 6 filmes favoritos.
+Cada imagem é clicável e leva para a página da Wikipédia do respectivo filme.
+
+## Estrutura:
+- filmes.html
+- matrix.jpg
+- inception.jpg
+- darkknight.jpg
+- interstellar.jpg
+- toystory.jpg
+- titanic.jpg
+
+## Tecnologias:
+- HTML5
+- CSS3
+-->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Meus Filmes Favoritos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #111;
+            color: #fff;
+            text-align: center;
+        }
+        h1 {
+            margin-top: 20px;
+        }
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            padding: 20px;
+        }
+        .galeria img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s;
+        }
+        .galeria img:hover {
+            transform: scale(1.05);
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎬 Meus Filmes Favoritos 🎬</h1>
+    <div class="galeria">
+        <a href="https://pt.wikipedia.org/wiki/The_Matrix" target="_blank">
+            <img src="matrix.jpg" alt="Matrix">
+        </a>
+        <a href="https://pt.wikipedia.org/wiki/Inception" target="_blank">
+            <img src="inception.jpg" alt="A Origem">
+        </a>
+        <a href="https://pt.wikipedia.org/wiki/The_Dark_Knight" target="_blank">
+            <img src="darkknight.jpg" alt="Batman - O Cavaleiro das Trevas">
+        </a>
+        <a href="https://pt.wikipedia.org/wiki/Interstellar" target="_blank">
+            <img src="interstellar.jpg" alt="Interestelar">
+        </a>
+        <a href="https://pt.wikipedia.org/wiki/Toy_Story" target="_blank">
+            <img src="toystory.jpg" alt="Toy Story">
+        </a>
+        <a href="https://pt.wikipedia.org/wiki/Titanic_(filme_de_1997)" target="_blank">
+            <img src="titanic.jpg" alt="Titanic">
+        </a>
+    </div>
+</body>
+</html>
